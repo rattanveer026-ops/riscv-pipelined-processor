@@ -1,0 +1,19 @@
+# Vivado run & temporary directories
+/*.runs/
+/*.rel/
+/*.cache/
+/*.hw/
+/*.ip_user_files/
+/*.sim/
+/*.gen/
+
+# Log and journal files
+*.log
+*.jou
+*.str
+*.pb
+
+# Temporary OS/Editor files
+.DS_Store
+Thumbs.db
+.vscode/
