@@ -17,3 +17,8 @@
 .DS_Store
 Thumbs.db
 .vscode/
+# Build outputs (regenerate with make / scripts/vivado_project.tcl)
+/build/
+/vivado/
+.Xil/
+xsim.dir/
